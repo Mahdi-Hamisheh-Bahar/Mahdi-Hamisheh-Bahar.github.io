@@ -8,6 +8,6 @@ redirect_from:
 ---
 
 
-I am a PhD candidate in Operations Management at the University of Lille (LEM) and IESEG School of Management. My works focuses on optimization, machine learning, and causal inference, especially in applications related to healthcare, supply chains, and complex decision-making systems.
+My works focuses on optimization, machine learning, and causal inference, especially in applications related to healthcare, supply chains, and complex decision-making systems.
 
 
